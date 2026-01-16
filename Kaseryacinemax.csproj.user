@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="FilmListesi.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="FrmAcilis.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmAnaform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmBiletDetay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmBiletOlustur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmBiletSorgula.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmFilmDetay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frmfilmkayit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frmfilmlistesi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmOyuncuKayit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmSalonatama.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmSalonKayit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmYonetmenKayit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmYonetmenListesi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrnFilmDetay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="olictearaci.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="OyuncuListesi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OyuncuListesi1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SalonListesi.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="yListeAraci1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="YonetmenListesi.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
